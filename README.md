@@ -5,7 +5,6 @@ H3-World is the **first interactive world model** built on [MiniMax-H3](https://
 <a href="https://arxiv.org/abs/2609.01560"><img src="https://img.shields.io/badge/arXiv-H3--World-A42C25.svg" alt="arXiv"></a>
 <a href="https://huggingface.co/DANNY621/H3-World"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-ffbd45.svg" alt="Hugging Face model"></a>
 <a href="https://danzer1xxxxchan.github.io/H3-World"><img src="https://img.shields.io/badge/Web-Project%20Page-1d72b8.svg" alt="Project page"></a>
-<a href="https://modelscope.cn/models/DANNY621/H3-World"><img src="https://img.shields.io/badge/ModelScope-H3--World-purple?logo=modelscope" alt="ModelScope"></a>
 
 https://github.com/user-attachments/assets/1c862995-8809-447e-bade-2c47bfdb2738
 
@@ -142,16 +141,14 @@ The H3-World LoRA checkpoint is not covered by this source-code license. It is a
 ## 📚 Citation
 
 ```bibtex
-@misc{chen2026h3worldturninglanguageunderstanding,
+@inproceedings{chen2026h3worldturninglanguageunderstanding,
       title={H3-World: Turning Language Understanding into World Control},
       author={Danze Chen and Zeqing Wang and Ziyue Lin and Xingyi Yang and Yeying Jin},
-      year={2026},
-      eprint={2609.01560},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
+      booktitle={International Conference on Learning Representations (ICLR)},
+      year={2027},
       url={https://arxiv.org/abs/2609.01560},
 }
 ```
 
 If you find this project helpful, a star ⭐ would be greatly appreciated!
-<a href="https://star-history.com/#Danzer1xxxxChan/H3-World&Date"><img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Danzer1xxxxChan/H3-World&type=Date"></a>
+<a href="https://star-history.com/#YeyingLab/H3-World&Date"><img alt="Star History Chart" src="https://api.star-history.com/svg?repos=YeyingLab/H3-World&type=Date"></a>
